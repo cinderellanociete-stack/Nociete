@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music World Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>♫</h2>
+        <a href="#home">⌂</a>
+        <a href="#trending">♫</a>
+        <a href="#artists">♬</a>
+        <a href="#playlists">♡</a>
+        <a href="#player">▶</a>
+        <a href="index.html">↪</a>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content" id="home">
+
+        <header class="topbar">
+            <input type="text" id="searchInput"
+                placeholder="Search songs or artists...">
+
+            <div class="profile">
+                <span>●</span> Music Lover
+            </div>
+        </header>
+
+        <h2>Welcome back, Music Lover!</h2>
+        <p class="subtitle">Enjoy your music and discover new songs.</p>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div>
+                <span class="tag">NEW MUSIC</span>
+                <h1>Listen to<br>trending songs<br>all the time</h1>
+                <p>Discover your favorite music and enjoy every beat.</p>
+                <a href="#trending" class="explore-btn">Explore Now →</a>
+            </div>
+            <div class="hero-icon">🎺</div>
+        </section>
+
+        <!-- TRENDING -->
+        <section id="trending">
+            <div class="section-heading">
+                <h2>Trending Songs</h2>
+                <span>Popular Now</span>
+            </div>
+
+            <div class="song-list">
+
+                <div class="song" data-name="Ordinary">
+                    <div class="song-cover">🎧</div>
+                    <div class="song-info">
+                        <h3>Ordinary</h3>
+                        <p>Alex Warren</p>
+                    </div>
+                    <button class="play-btn" data-song="Ordinary">▶</button>
+                </div>
+
+                <div class="song" data-name="What I Want">
+                    <div class="song-cover">🎵</div>
+                    <div class="song-info">
+                        <h3>What I Want</h3>
+                        <p>Popular Artist</p>
+                    </div>
+                    <button class="play-btn" data-song="What I Want">▶</button>
+                </div>
+
+                <div class="song" data-name="Manchild">
+                    <div class="song-cover">🎤</div>
+                    <div class="song-info">
+                        <h3>Manchild</h3>
+                        <p>Sabrina Carpenter</p>
+                    </div>
+                    <button class="play-btn" data-song="Manchild">▶</button>
+                </div>
+
+                <div class="song" data-name="Just In Case">
+                    <div class="song-cover">🎶</div>
+                    <div class="song-info">
+                        <h3>Just In Case</h3>
+                        <p>New Music</p>
+                    </div>
+                    <button class="play-btn" data-song="Just In Case">▶</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TOP ARTISTS -->
+        <section id="artists">
+            <div class="section-heading">
+                <h2>Top Artists</h2>
+            </div>
+
+            <div class="artist-list">
+                <div class="artist">
+                    <div class="artist-avatar">🎤</div>
+                    <h3>Alex Warren</h3>
+                    <p>Pop Artist</p>
+                </div>
+
+                <div class="artist">
+                    <div class="artist-avatar">🎸</div>
+                    <h3>Sabrina</h3>
+                    <p>Pop Artist</p>
+                </div>
+
+                <div class="artist">
+                    <div class="artist-avatar">🎹</div>
+                    <h3>Billie Eilish</h3>
+                    <p>Music Artist</p>
+                </div>
+
+                <div class="artist">
+                    <div class="artist-avatar">🎧</div>
+                    <h3>Taylor Swift</h3>
+                    <p>Pop Artist</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PLAYLISTS -->
+        <section id="playlists">
+            <div class="section-heading">
+                <h2>My Playlists</h2>
+            </div>
+
+            <div class="playlist-list">
+                <div class="playlist-card">
+                    <div class="playlist-image image-one">🎧</div>
+                    <h3>Chill Vibes</h3>
+                    <p>Relaxing Music</p>
+                </div>
+
+                <div class="playlist-card">
+                    <div class="playlist-image image-two">🎵</div>
+                    <h3>Love Songs</h3>
+                    <p>Romantic Music</p>
+                </div>
+
+                <div class="playlist-card">
+                    <div class="playlist-image image-three">🎤</div>
+                    <h3>Pop Hits</h3>
+                    <p>Best Pop Songs</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MUSIC PLAYER -->
+        <section class="music-player" id="player">
+            <div class="now-playing">
+                <span>🎧</span>
+                <div>
+                    <h3 id="currentSong">No song selected</h3>
+                    <p>Music World Player</p>
+                </div>
+            </div>
+
+            <div class="player-controls">
+                <button id="prevBtn">⏮</button>
+                <button id="mainPlayBtn">▶</button>
+                <button id="nextBtn">⏭</button>
+            </div>
+
+            <p id="playerStatus">Select a song to play</p>
+        </section>
+
+        <footer>
+            <p>© 2026 Music World | All Rights Reserved</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
